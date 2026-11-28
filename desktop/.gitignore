@@ -1,0 +1,5 @@
+build/
+.gradle/
+compose-blob/
+*.exe
+*.msi

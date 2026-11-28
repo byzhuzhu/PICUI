@@ -1,0 +1,33 @@
+# 构建产物
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+compose-blob/
+out/
+
+# 本地环境
+local.properties
+
+# 签名与密钥（绝不入库）
+keystore.properties
+*.jks
+*.keystore
+*.p12
+
+# 包体走 Releases，不入库
+*.apk
+*.aab
+*.exe
+*.msi
+*.dmg
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 备份文件
+*.bak
+*.bak-*
+*.orig
